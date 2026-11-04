@@ -200,4 +200,6 @@ export PATH="/Users/fernandocorrales/.local/share/fnm/node-versions/v24.15.0/ins
 # Cotizador — VPS (INT-116)
 export SERVIDOR_COTIZADOR=64.177.87.202
 
-eval "$(/Users/fernandocorrales/.local/bin/mise activate zsh)" # added by https://mise.run/zsh
+if command -v mise >/dev/null 2>&1; then
+  eval "$(mise activate zsh)"
+fi

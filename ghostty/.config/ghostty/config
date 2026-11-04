@@ -3,6 +3,8 @@ background-blur-radius = 20
 
 theme = TokyoNight Night
 
+shell-integration = zsh
+
 background = 1f1f28
 foreground = dcd7ba
 cursor-color = c8c093
