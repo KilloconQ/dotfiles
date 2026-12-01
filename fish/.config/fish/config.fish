@@ -135,7 +135,6 @@ alias dot='z dotfiles; nvim .'
 alias lg='lazygit'
 alias v='nvim'
 alias vk='NVIM_APPNAME=nvim-kickstart nvim'
-
 if type -q bat
     alias cat='bat --style=plain'
 end

@@ -86,6 +86,7 @@ alias dot='z dotfiles; nvim .'
 alias lg='lazygit'
 alias v='nvim'
 alias vk='NVIM_APPNAME="nvim-kickstart" nvim'
+alias vf='NVIM_APPNAME="nvim-fff" nvim'
 
 if command -v bat &> /dev/null; then
     alias cat="bat --style=plain"
@@ -104,7 +105,6 @@ alias zlearn='zellij a learn'
 alias twork='tmux new -A -s work'
 alias tdev='tmux new -A -s dev'
 alias tlearn='tmux new -A -s learn'
-alias gen='kqgen'
 
 # Git
 alias ga='git add .'
@@ -145,22 +145,13 @@ alias bx='bunx'
 if command -v eza >/dev/null; then
   alias ls='eza --icons --group-directories-first'
   alias ll='eza -l --icons --group-directories-first --no-time'
+  alias lla='eza -la --icons --group-directories-first --no-time'
   alias la='eza -a --icons --group-directories-first'
   alias lt='eza --tree --icons --level=2 --group-directories-first'
 fi
 
-# ya_zed
-ya_zed() {
-  local tmp
-  tmp=$(mktemp -t "yazi-chooser.XXXXXXXXXX")
-  yazi --chooser-file "$tmp" "$@"
-  if [ -s "$tmp" ]; then
-    local opened_file
-    opened_file=$(head -n 1 "$tmp")
-    [[ -n "$opened_file" ]] && zed --add "$opened_file"
-  fi
-  rm -f "$tmp"
-}
+#ai
+alias cc='claude'
 
 # ——————————————————————————————————————————————
 # 9. OpenCode
