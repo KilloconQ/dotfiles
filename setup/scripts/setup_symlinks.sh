@@ -5,7 +5,7 @@ cd "$DOTFILES_DIR" || { log_error "No se pudo entrar a $DOTFILES_DIR"; exit 1; }
 mkdir -p "$HOME/.config"
 
 # Packages comunes a todos los sistemas
-COMMON_PACKAGES=(nvim zsh fish zellij starship git wezterm opencode claude)
+COMMON_PACKAGES=(nvim zsh starship git wezterm claude)
 
 log_info "Aplicando stow para packages comunes..."
 for pkg in "${COMMON_PACKAGES[@]}"; do

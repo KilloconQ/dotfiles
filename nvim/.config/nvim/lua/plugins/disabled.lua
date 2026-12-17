@@ -9,10 +9,6 @@ return {
     enabled = true, -- Disable this plugin
   },
   {
-    "NickvanDyke/opencode.nvim",
-    enabled = false,
-  },
-  {
     "coder/claudecode.nvim",
     enabled = true,
   },

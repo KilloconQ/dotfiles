@@ -96,10 +96,6 @@ if command -v rg &> /dev/null; then
     alias grep="rg"
 fi
 
-# Zellij
-alias zwork='zellij a work'
-alias zdev='zellij a dev'
-alias zlearn='zellij a learn'
 
 # Tmux
 alias twork='tmux new -A -s work'
@@ -152,11 +148,6 @@ fi
 
 #ai
 alias cc='claude'
-
-# ——————————————————————————————————————————————
-# 9. OpenCode
-# ——————————————————————————————————————————————
-export PATH="$HOME/.opencode/bin:$PATH"
 
 # ——————————————————————————————————————————————
 # 10. Google Cloud SDK (opcional)

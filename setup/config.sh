@@ -157,21 +157,16 @@ safe_source ./scripts/setup_bun.sh
 safe_source ./scripts/setup_rust.sh
 safe_source ./scripts/setup_go.sh
 safe_source ./scripts/setup_symlinks.sh
-safe_source ./scripts/setup_opencode.sh
 safe_source ./scripts/setup_claudecode.sh
 
 # ---------------------------------------------------------
 # SELECCIÓN DE SHELL
 # ---------------------------------------------------------
 echo "¿Qué shell querés usar?"
-select SHELL_CHOICE in "zsh" "fish" "ninguno"; do
+select SHELL_CHOICE in "zsh" "ninguno"; do
   case $SHELL_CHOICE in
   zsh)
     safe_source ./scripts/setup_zsh.sh
-    break
-    ;;
-  fish)
-    safe_source ./scripts/setup_fish.sh
     break
     ;;
   ninguno)
